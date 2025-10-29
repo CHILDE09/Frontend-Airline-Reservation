@@ -1,0 +1,26 @@
+/* Apply background and text color using Tailwind classes */
+body {
+  background-color: rgb(248, 250, 252); /* same as bg-slate-50 */
+  color: rgb(30, 41, 59); /* same as text-slate-800 */
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+/* Make sure the app takes full height */
+html, body, #root {
+  height: 100%;
+}
+
+/* Apply background and text color using Tailwind classes */
+body {
+  background-color: rgb(248 250 252); /* same as bg-slate-50 */
+  color: rgb(30 41 59); /* same as text-slate-800 */
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+/* Custom shadow for cards */
+card-shadow {
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+}
+
